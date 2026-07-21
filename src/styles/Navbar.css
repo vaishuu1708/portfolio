@@ -1,0 +1,75 @@
+.custom-navbar{
+
+background:#0f172a;
+
+padding:15px 0;
+
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.navbar-brand{
+
+font-size:30px;
+
+font-weight:bold;
+
+color:white !important;
+
+}
+
+.navbar ul{
+
+display:flex;
+
+gap:25px;
+
+margin:auto;
+
+}
+
+.navbar ul li{
+
+list-style:none;
+
+}
+
+.navbar ul li a{
+
+text-decoration:none;
+
+color:white;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.navbar ul li a:hover{
+
+color:#38bdf8;
+
+}
+
+.social{
+
+display:flex;
+
+gap:18px;
+
+font-size:22px;
+
+}
+
+.social a{
+
+color:white;
+
+}
+
+.social a:hover{
+
+color:#38bdf8;
+
+}

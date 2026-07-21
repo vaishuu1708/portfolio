@@ -1,0 +1,51 @@
+.contact{
+
+background:white;
+
+}
+
+.contact-card{
+
+padding:35px;
+
+background:#f8fafc;
+
+border-radius:20px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.contact-card p{
+
+font-size:18px;
+
+margin:20px 0;
+
+}
+
+.social-links{
+
+display:flex;
+
+gap:25px;
+
+font-size:35px;
+
+margin-top:25px;
+
+}
+
+.social-links a{
+
+color:#2563eb;
+
+transition:.3s;
+
+}
+
+.social-links a:hover{
+
+transform:scale(1.2);
+
+}

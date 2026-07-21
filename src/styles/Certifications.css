@@ -1,0 +1,37 @@
+.certifications{
+
+background:white;
+
+}
+
+.certificate-card{
+
+padding:30px;
+
+text-align:center;
+
+background:#f8fafc;
+
+border-radius:20px;
+
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+.certificate-card:hover{
+
+transform:scale(1.05);
+
+}
+
+.certificate-card svg{
+
+font-size:45px;
+
+color:#2563eb;
+
+margin-bottom:20px;
+
+}
